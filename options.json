@@ -8,7 +8,17 @@
     "exclude": [],
     "order": [
       "Home.md",
-      "The-Proccess.md"
+      "Home_About-the-Team.md",
+      "The-Proccess.md",
+      "The-Proccess_Needfinding.md",
+      "The-Proccess_Synthesizing.md",
+      "The-Proccess_Ideation.md",
+      "The-Proccess_Idea-Selection.md",
+      "The-Proccess_Prototyping.md",
+      "The-Proccess_Project-Planning.md",
+      "The-Proccess_Business-Plans.md",
+      "The-Proccess_Pitching.md",
+      "The-Proccess_**Demo-Day**.md"
     ]
   },
   "separator": "_",
