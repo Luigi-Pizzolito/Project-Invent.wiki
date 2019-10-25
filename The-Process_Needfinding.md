@@ -9,13 +9,27 @@ We started looking for needs by visiting the _Ting Ting Deaf School_ which is a 
 
 
 ### The Visit(s)
+(to post pictures and video of visit)
 
 ### Interview Results
+(Summaries of Interviews go here)
 
 
 ## Students in _Nanjing International School_ with Autism Spectrum Disorder
 We are also considering working with students with _ASD_ in our own school.
+
+
+### Background Research
+(ASD reseach goes here)
+
+#### General Autism Research
+(General ASD reseach goes here)
+
+#### Existing Products
+(Existing ASD products goes here)
+
 ### Brainstorming Questions
+(to be filled in before interviewing Fan)
 
 ### Interview
 
