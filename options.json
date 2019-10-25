@@ -13,7 +13,16 @@
       "The-Product.md",
       "The-Product_Concept.md",
       "The-Product_Prototype.md",
-      "The-Product_Production.md"
+      "The-Process.md",
+      "The-Process_Needfinding.md",
+      "The-Process_Synthesizing.md",
+      "The-Process_Ideation.md",
+      "The-Process_Idea-Selection.md",
+      "The-Process_Prototyping.md",
+      "The-Process_Project-Planning.md",
+      "The-Process_Business-Plans.md",
+      "The-Process_Pitching.md",
+      "The-Process_**Demo-Day**.md"
     ]
   },
   "separator": "_",
