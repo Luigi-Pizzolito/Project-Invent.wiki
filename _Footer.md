@@ -1,1 +1,1 @@
-`<TEAM NAME>` is the first _Project Invent_ team outside of the US, in Nanjing. We are aiming to help `<TARGET>` with our product, the `<PRODUCT NAME>` a `<DESCRIPTION`.
+`<TEAM NAME>` is the first _Project Invent_ team outside of the US, in Nanjing. We are aiming to help `<TARGET>` with our product, the `<PRODUCT NAME>` a `<DESCRIPTION>`.
