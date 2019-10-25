@@ -12,7 +12,6 @@
     * [Synthesizing](./The-Process_Synthesizing)
     * [Ideation](./The-Process_Ideation)
     * [Idea Selection](./The-Process_Idea-Selection)
-    * [Prototyping](./The-Process_Prototyping)
     * [Project Planning](./The-Process_Project-Planning)
     * [Business Plans](./The-Process_Business-Plans)
     * [Pitching](./The-Process_Pitching)
