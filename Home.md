@@ -1,5 +1,4 @@
-Welcome to the PI wiki!
-***
+Welcome to our PI wiki!
 
 
 # Organisational Plan
