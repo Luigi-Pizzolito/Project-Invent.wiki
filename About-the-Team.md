@@ -1,6 +1,6 @@
 # Our Team
 (team picture)  
-`<TEAM NAME>` is the first _Project Invent_ team outside of the USA in Nanjing, China. We are aiming to help `<TARGET>` with our product, the `<PRODUCT NAME>` a `<DESCRIPTION>`.
+`<TEAM NAME>` is the first _Project Invent_ team outside of the USA in Nanjing, China. We are aiming to help `<TARGET>` with our product, the `<PRODUCT NAME>` a `<DESCRIPTION>`. We `<WHAT_WE_DO_AND_WHY_WE_ARE_AWESOME>`.
 
 ## Members
 ### Luigi Pizzolito
