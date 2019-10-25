@@ -1,14 +1,16 @@
-# `<PRODUCT_NAME>` Prototypes
+# `<PRODUCT_NAME>` Prototyping
 
-# Prototype #1
+### Gathering Supplies
+
+## Prototype #1
 (photo)  
 Desc.
 
-# Prototype #2
+## Prototype #2
 (photo)  
 Desc.
 
-# ...
+## ...
 
 
 ***
