@@ -3,7 +3,10 @@ We found two main communities that we could possibly help with a physical techno
 
 ## _Ting Ting Deaf School_
 We started looking for needs by visiting the _Ting Ting Deaf School_ which is a local Chinese school that has students with cochlear implants and special needs.
+
 ### Brainstorming Questions
+[ ![Padlet Questions for Ting Ting Brainstorm](https://luigi-pizzolito.github.io/PI/misc_img/padlet-tbr3xu1ahfnn.png) ](https://padlet.com/nikmadalinski/projectinventquestions)
+
 
 ### The Visit(s)
 
