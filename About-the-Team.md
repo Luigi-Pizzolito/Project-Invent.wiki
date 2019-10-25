@@ -5,55 +5,55 @@
 ## Members
 ### Luigi Pizzolito
 (profile picture)  
-_Role:_ <PI_ROLE>  
-_Interests:_ <SELF_BIO>  
-_Social:_ <ACCOUNT_LINKS>  
+**Role:** <PI_ROLE>  
+**Interests:** <SELF_BIO>  
+**Social:** <ACCOUNT_LINKS>  
 
 ### Winston Zha
 (profile picture)  
-_Role:_ <PI_ROLE>  
-_Interests:_ <SELF_BIO>  
-_Social:_ <ACCOUNT_LINKS>  
+**Role:** <PI_ROLE>  
+**Interests:** <SELF_BIO>  
+**Social:** <ACCOUNT_LINKS>  
 
 ### Junseong Hwang
 (profile picture)  
-_Role:_ <PI_ROLE>  
-_Interests:_ <SELF_BIO>  
-_Social:_ <ACCOUNT_LINKS>  
+**Role:** <PI_ROLE>  
+**Interests:** <SELF_BIO>  
+**Social:** <ACCOUNT_LINKS>  
 
 ### Mingeon Kim
 (profile picture)  
-_Role:_ <PI_ROLE>  
-_Interests:_ <SELF_BIO>  
-_Social:_ <ACCOUNT_LINKS>  
+**Role:** <PI_ROLE>  
+**Interests:** <SELF_BIO>  
+**Social:** <ACCOUNT_LINKS>   
 
 ### Michael Wanfang Yuan
 (profile picture)  
-_Role:_ <PI_ROLE>  
-_Interests:_ <SELF_BIO>  
-_Social:_ <ACCOUNT_LINKS>  
+**Role:** <PI_ROLE>  
+**Interests:** <SELF_BIO>  
+**Social:** <ACCOUNT_LINKS>   
 
 ### Jumin Park
 (profile picture)  
-_Role:_ <PI_ROLE>  
-_Interests:_ <SELF_BIO>  
-_Social:_ <ACCOUNT_LINKS>  
+**Role:** <PI_ROLE>  
+**Interests:** <SELF_BIO>  
+**Social:** <ACCOUNT_LINKS>  
 
 ### Yixuan Chen
 (profile picture)  
-_Role:_ <PI_ROLE>  
-_Interests:_ <SELF_BIO>  
-_Social:_ <ACCOUNT_LINKS>  
+**Role:** <PI_ROLE>  
+**Interests:** <SELF_BIO>  
+**Social:** <ACCOUNT_LINKS>   
 
 ### Runqi Zhang
 (profile picture)  
-_Role:_ <PI_ROLE>  
-_Interests:_ <SELF_BIO>  
-_Social:_ <ACCOUNT_LINKS>  
+**Role:** <PI_ROLE>  
+**Interests:** <SELF_BIO>  
+**Social:** <ACCOUNT_LINKS>  
 
 ### Sherry Chenyue Zhao
 (profile picture)  
-_Role:_ <PI_ROLE>  
-_Interests:_ <SELF_BIO>  
-_Social:_ <ACCOUNT_LINKS>  
+**Role:** <PI_ROLE>  
+**Interests:** <SELF_BIO>  
+**Social:** <ACCOUNT_LINKS>  
 
