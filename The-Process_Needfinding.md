@@ -1,5 +1,5 @@
 # Needfinding
-We found two main communities that we could possibly help with physical technology; our own school community and the local Deaf School.
+We found two main communities that we could possibly help with physical technology; our own school community and the local Deaf school.
 
 
 
